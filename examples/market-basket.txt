@@ -1,0 +1,7 @@
+# Classic five-transaction example, one basket per line.
+# Try: ./demo.sh --file examples/market-basket.txt --minsup 0.6 --minconf 0.7
+bread, milk
+bread, diaper, beer, eggs
+milk, diaper, beer, cola
+bread, milk, diaper, beer
+bread, milk, diaper, cola
